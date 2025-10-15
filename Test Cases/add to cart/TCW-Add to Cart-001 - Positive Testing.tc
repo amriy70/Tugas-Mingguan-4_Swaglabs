@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Berhasil login menggunakan username dan password, dan menampilkan page produk.</description>
+   <name>TCW-Add to Cart-001 - Positive Testing</name>
+   <tag>high</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>c683f2eb-d1c6-449d-bf00-dd505e62bd8b</testCaseGuid>
+</TestCaseEntity>

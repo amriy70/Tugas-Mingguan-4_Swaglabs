@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Memverifikasi sistem menolak melanjutkan proses checkout product jika informasi belum lengkap di page &quot;checkout information&quot;.</description>
+   <name>TCW-Add to Cart-002 - Negative Testing</name>
+   <tag>high, negative case</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>72eaa778-6e67-4e7e-ac0c-25769277064e</testCaseGuid>
+</TestCaseEntity>

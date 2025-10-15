@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Berhasil login menggunakan username dan password, dan menampilkan page &quot;inventory&quot; (products)</description>
+   <name>TCW-Login-001 - Positive Testing</name>
+   <tag>high, positive test</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>54ffd8b0-bf50-41cc-98ca-cab988a43de3</testCaseGuid>
+</TestCaseEntity>

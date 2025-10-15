@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>login gagal menggunakan username &quot;locked_out_user&quot;</description>
+   <name>TCW-Login-002 - Negative Testing</name>
+   <tag>high, negative case</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>f70e7fb0-fec4-47ab-9fbd-a77a69de3629</testCaseGuid>
+</TestCaseEntity>
